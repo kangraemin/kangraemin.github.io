@@ -16,3 +16,5 @@ permalink: /llms.txt
 ### {{ c[0] }}
 {% for p in c[1] %}- [{{ p.title | strip }}]({{ p.url | absolute_url }}): {{ p.date | date: "%Y-%m-%d" }}{% if p.description %} — {{ p.description | strip_newlines | truncate: 120 }}{% endif %}
 {% endfor %}{% endfor %}
+
+- [일본 마운자로 비용 계산기](https://kangraemin.github.io/mounjaro-japan/): 도쿄·후쿠오카 왕복 항공권+숙박+마운자로 3개월분 총액을 날짜별로 한국 약국 가격과 비교. 항공권·병원 가격 매일 갱신.
