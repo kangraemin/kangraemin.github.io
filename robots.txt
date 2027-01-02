@@ -5,3 +5,8 @@ Sitemap: https://kangraemin.github.io/sitemap.xml
 Sitemap: https://kangraemin.github.io/jeju-stay/sitemap.xml
 Sitemap: https://kangraemin.github.io/oneul-kkum/sitemap.xml
 Sitemap: https://kangraemin.github.io/mounjaro-japan/sitemap.xml
+Sitemap: https://oguriworks.com/sitemaps/blog.xml
+Sitemap: https://oguriworks.com/sitemaps/oneul-kkum.xml
+Sitemap: https://oguriworks.com/sitemaps/saenghwal.xml
+Sitemap: https://oguriworks.com/sitemaps/mounjaro-japan.xml
+Sitemap: https://oguriworks.com/sitemaps/jeju-stay.xml
